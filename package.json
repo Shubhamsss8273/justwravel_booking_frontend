@@ -6,6 +6,7 @@
     "start": "webpack serve",
     "build": "webpack --mode production"
   },
+  "homepage": ".",
   "keywords": [],
   "author": "",
   "license": "ISC",
